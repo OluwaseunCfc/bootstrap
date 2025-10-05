@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.5.1-web/css/all.min.css">
+</head>
+<body>
+
+    <!-- alert component -->
+     <div
+        class="alert alert-success w-25 mx-auto text-center"
+        role="alert"
+    >
+        <strong>Sucess</strong> Login Sucessful
+    </div>
+
+    <!-- navbar -->
+    <nav
+        class="navbar navbar-expand-sm navbar-light bg-light"
+    >
+        <div class="container">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button
+                class="navbar-toggler d-lg-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavId"
+                aria-controls="collapsibleNavId"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+                <ul class="navbar-nav  mx-auto mt-2 mt-lg-0">
+                    <li class="nav-item me-5">
+                        <a class="nav-link active" href="#" aria-current="page"
+                            >Home
+                            <span class="visually-hidden">(current)</span></a
+                        >
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <!-- dropdown component -->
+                    <li class="nav-item me-5 dropdown">
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="dropdownId"
+                            data-bs-toggle="dropdown"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            >Dropdown</a
+                        >
+                        <div
+                            class="dropdown-menu"
+                            aria-labelledby="dropdownId"
+                        >
+                            <a class="dropdown-item" href="#"
+                                >Action 1</a
+                            >
+                            <a class="dropdown-item" href="#"
+                                >Action 2</a
+                            >
+                        </div>
+                    </li>
+                </ul>
+                    <button
+                        class="btn btn-md btn-outline-primary my-2 my-sm-0"
+                        type="submit"
+                    >
+                        SIGNUP
+                    </button>
+
+                    <!-- Modal trigger button -->
+                    <button
+                        type="button"
+                        class="btn btn-primary btn-md mx-3"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalId"
+                    >
+                        Launch
+                    </button>
+                    
+                    <!-- Modal Body -->
+                    <!-- if you want to close by clicking outside the modal, delete the last endpoint:data-bs-backdrop and data-bs-keyboard -->
+                    <div
+                        class="modal fade"
+                        id="modalId"
+                        tabindex="-1"
+                        data-bs-backdrop="static"
+                        data-bs-keyboard="false"
+                        
+                        role="dialog"
+                        aria-labelledby="modalTitleId"
+                        aria-hidden="true"
+                    >
+                        <div
+                            class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-md"
+                            role="document"
+                        >
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modalTitleId">
+                                        Post New Product
+                                    </h5>
+                                    <button
+                                        type="button"
+                                        class="btn-close"
+                                        data-bs-dismiss="modal"
+                                        aria-label="Close"
+                                    ></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form action="">
+                                        <input type="text" placeholder="product-name " class="form-control">
+                                        <input type="text" placeholder="product-description " class="form-control">
+                                        <input type="file" placeholder="picture " class="form-control">
+                                        <input type="submit" value="post" class="btn btn-primary my-3">
+                                    </form>
+                                </div>
+                                <!-- <div class="modal-footer">
+                                    <button
+                                        type="button"
+                                        class="btn btn-secondary"
+                                        data-bs-dismiss="modal"
+                                    >
+                                        Close
+                                    </button>
+                                    <button type="button" class="btn btn-primary">Save</button>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Optional: Place to the bottom of scripts -->
+                    <script>
+                        const myModal = new bootstrap.Modal(
+                            document.getElementById("modalId"),
+                            options,
+                        );
+                    </script>
+                    
+                </form>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- carousel component -->
+    <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+        <ol class="carousel-indicators">
+            <li
+                data-bs-target="#carouselId"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="First slide"
+            ></li>
+            <li
+                data-bs-target="#carouselId"
+                data-bs-slide-to="1"
+                aria-label="Second slide"
+            ></li>
+            <li 
+                data-bs-target="#carouselId"
+                data-bs-slide-to="2"
+                aria-label="Third slide"
+            ></li>
+
+            <li 
+                data-bs-target="#carouselId"
+                data-bs-slide-to="3"
+                aria-label="Fourth slide"
+            ></li>
+        </ol>
+        <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+                <img 
+                    src="./assets/sign-post.jpg"
+                    class="w-100 d-block"
+                    alt="First slide"
+                />
+            </div>
+            <div class="carousel-item">
+                <img
+                    src="./assets/bill board.jpg"
+                    class="w-100 d-block"
+                    alt="Second slide"
+                />
+            </div>
+            <div class="carousel-item">
+                <img
+                    src="./assets/store.jpg"
+                    class="w-100 d-block"
+                    alt="Third slide"
+                />
+            </div>
+
+            <div class="carousel-item">
+                <img
+                    src="./assets/ads.jpg"
+                    class="w-100 d-block"
+                    alt="Fourth slide"
+                />
+            </div>
+        </div>
+        <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselId"
+            data-bs-slide="prev"
+        >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselId"
+            data-bs-slide="next"
+        >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <button
+        class="btn btn-light border-1 border-black- position-relative"
+    >
+        <span
+            class="badge bg-danger position-absolute top-0 right-0"
+            >12</span
+        >
+    </button>
+    
+    <i class="fa-solid fa-shopping-cart"></i>
+    <div class="container">
+        <div class="dropdown open">
+            <button
+                class="btn btn-secondary dropdown-toggle"
+                type="button"
+                id="triggerId"
+                data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+            >
+                Dropdown
+            </button>
+            <div class="dropdown-menu" aria-labelledby="triggerId">
+                <button class="dropdown-item" href="#">Action</button>
+                <button class="dropdown-item disabled" href="#">
+                    Disabled action
+                </button>
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Nav tag starts here -->
+        <div>
+            <!-- Nav tabs -->
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button
+                        class="nav-link active"
+                        id="home-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#home"
+                        type="button"
+                        role="tab"
+                        aria-controls="home"
+                        aria-selected="true"
+                    >
+                        Home
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button
+                        class="nav-link"
+                        id="profile-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#profile"
+                        type="button"
+                        role="tab"
+                        aria-controls="profile"
+                        aria-selected="false"
+                    >
+                        Profile
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button
+                        class="nav-link"
+                        id="messages-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#messages"
+                        type="button"
+                        role="tab"
+                        aria-controls="messages"
+                        aria-selected="false"
+                    >
+                        Messages
+                    </button>
+                </li>
+
+                <li class="nav-item" role="presentation">
+                    <button
+                        class="nav-link"
+                        id="About-tab"
+                        data-bs-toggle="tab"
+                        data-bs-target="#About"
+                        type="button"
+                        role="tab"
+                        aria-controls="messages"
+                        aria-selected="false"
+                    >
+                        About
+                    </button>
+                </li>
+            </ul>
+            
+            <!-- Tab panes -->
+            <div class="tab-content">
+                <div
+                    class="tab-pane active"
+                    id="home"
+                    role="tabpanel"
+                    aria-labelledby="home-tab"
+                >
+                     home 
+                </div>
+                <div
+                    class="tab-pane"
+                    id="profile"
+                    role="tabpanel"
+                    aria-labelledby="profile-tab"
+                >
+                     profile 
+                </div>
+                <div
+                    class="tab-pane"
+                    id="messages"
+                    role="tabpanel"
+                    aria-labelledby="messages-tab"
+                >
+                     messages 
+                </div>
+
+                <div
+                    class="tab-pane"
+                    id="About"
+                    role="tabpanel"
+                    aria-labelledby="About-tab"
+                >
+                     About
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio, quos! Corporis porro, est iusto nam cum molestias delectus. Earum est sint, sunt dignissimos fugit minus error expedita unde odit autem nulla repudiandae ab sapiente eius iure, natus suscipit, impedit saepe sit. Provident vitae esse tenetur nostrum doloribus alias magnam debitis.</p> 
+                </div>
+            </div>
+            
+        </div>
+
+    <!-- this is accordion component -->
+    <div class="container my-5">
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne"
+                    >
+                        What is HTML?
+                    </button>
+                </h2>
+                <div
+                    id="collapseOne"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample"
+                >
+                    <div class="accordion-body">
+                        HTML is an Hyper-text Markup Language used to structure a website.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="true"
+                        aria-controls="collapseTwo"
+                    >
+                        What is CSS?
+                    </button>
+                </h2>
+                <div
+                    id="collapseTwo"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample"
+                >
+                    <div class="accordion-body">
+                    CSS is a cascading stylesheet used to style a website.
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+
+  
+    
+    
+<script src="/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
